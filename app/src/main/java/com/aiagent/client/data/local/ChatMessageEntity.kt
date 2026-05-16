@@ -1,0 +1,14 @@
+package com.aiagent.client.data.local
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "chat_history")
+data class ChatMessageEntity(
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0,
+    val role: String,
+    val content: String,
+    val timestamp: Long = System.currentTimeMillis(),
+    val sessionId: String = "default"
+)
