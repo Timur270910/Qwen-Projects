@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Agent Client</string>
+    <string name="settings">Настройки</string>
+    <string name="api_key">API Ключ</string>
+    <string name="base_url">Базовый URL</string>
+    <string name="model">Модель</string>
+    <string name="save_and_connect">Сохранить и подключиться</string>
+    <string name="chat">Чат</string>
+    <string name="files">Файлы</string>
+    <string name="console">Консоль</string>
+    <string name="export">Экспорт</string>
+    <string name="apply_to_file">Применить к файлу</string>
+    <string name="download_project_zip">Скачать проект (.zip)</string>
+    <string name="type_message">Введите сообщение...</string>
+    <string name="send">Отправить</string>
+    <string name="you">Вы</string>
+    <string name="ai">AI</string>
+    <string name="current_directory">Текущая директория</string>
+    <string name="enter_command">Введите команду...</string>
+    <string name="no_files">Нет файлов</string>
+    <string name="delete">Удалить</string>
+    <string name="create_file">Создать файл</string>
+    <string name="create_folder">Создать папку</string>
+    <string name="file_name">Имя файла</string>
+    <string name="folder_name">Имя папки</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">OK</string>
+    <string name="error">Ошибка</string>
+    <string name="success">Успешно</string>
+    <string name="project_exported">Проект экспортирован</string>
+    <string name="config_saved">Настройки сохранены</string>
+</resources>
